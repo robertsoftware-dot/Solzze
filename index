@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Solzze - Soporte Técnico Remoto</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    .container {
+      max-width: 800px;
+      margin: 40px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    h1 {
+      text-align: center;
+      margin-bottom: 10px;
+    }
+    p {
+      line-height: 1.6;
+    }
+    .section {
+      margin-top: 20px;
+    }
+    .contact {
+      background: #e9f3ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Solzze</h1>
+    <p>Soporte técnico remoto y asistencia digital confiable.</p>
+
+    <div class="section">
+      <h2>Servicios</h2>
+      <p>• Soporte técnico remoto<br>
+         • Instalación y configuración de software<br>
+         • Optimización de computadoras<br>
+         • Asistencia para programas y herramientas digitales
+      </p>
+    </div>
+
+    <div class="contact">
+      <h2>Contacto</h2>
+      <p><strong>WhatsApp:</strong> +51 908 680 697<br>
+         <strong>Correo:</strong> soporte@solzze.com (opcional, si deseas agregar uno)<br>
+         <strong>Atención:</strong> Lunes a Domingo
+      </p>
+    </div>
+
+    <p style="text-align:center; margin-top:30px; font-size:14px; color:#777;">© 2025 Solzze</p>
+  </div>
+</body>
+</html>
